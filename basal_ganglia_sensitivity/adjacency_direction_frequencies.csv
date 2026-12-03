@@ -1,0 +1,451 @@
+group,pathway,hemisphere,n_subjects,threshold,feature_a,feature_b,a_to_b_count,b_to_a_count,no_edge_count,replicates,a_to_b_frequency,b_to_a_frequency,no_edge_frequency,adjacency_frequency,a_to_b_given_adjacency,direction_consistency_given_adjacency,stable_adjacency_ge_50pct,expected_reduced_pathway_adjacency
+HCP,direct,left,928,0.0,left striatum,left pallidum,4,96,0,100,0.04,0.96,0.0,1.0,0.04,0.96,True,True
+HCP,direct,left,928,0.0,left striatum,left thalamus,84,16,0,100,0.84,0.16,0.0,1.0,0.84,0.84,True,False
+HCP,direct,left,928,0.0,left pallidum,left thalamus,15,1,84,100,0.15,0.01,0.84,0.16,0.9375,0.9375,False,True
+HCP,direct,left,928,0.05,left striatum,left pallidum,4,96,0,100,0.04,0.96,0.0,1.0,0.04,0.96,True,True
+HCP,direct,left,928,0.05,left striatum,left thalamus,84,16,0,100,0.84,0.16,0.0,1.0,0.84,0.84,True,False
+HCP,direct,left,928,0.05,left pallidum,left thalamus,15,1,84,100,0.15,0.01,0.84,0.16,0.9375,0.9375,False,True
+HCP,direct,left,928,0.1,left striatum,left pallidum,4,96,0,100,0.04,0.96,0.0,1.0,0.04,0.96,True,True
+HCP,direct,left,928,0.1,left striatum,left thalamus,84,16,0,100,0.84,0.16,0.0,1.0,0.84,0.84,True,False
+HCP,direct,left,928,0.1,left pallidum,left thalamus,15,1,84,100,0.15,0.01,0.84,0.16,0.9375,0.9375,False,True
+HCP,direct,left,928,0.15,left striatum,left pallidum,4,96,0,100,0.04,0.96,0.0,1.0,0.04,0.96,True,True
+HCP,direct,left,928,0.15,left striatum,left thalamus,84,16,0,100,0.84,0.16,0.0,1.0,0.84,0.84,True,False
+HCP,direct,left,928,0.15,left pallidum,left thalamus,13,1,86,100,0.13,0.01,0.86,0.14,0.9285714285714285,0.9285714285714285,False,True
+HCP,direct,left,928,0.2,left striatum,left pallidum,4,96,0,100,0.04,0.96,0.0,1.0,0.04,0.96,True,True
+HCP,direct,left,928,0.2,left striatum,left thalamus,84,14,2,100,0.84,0.14,0.02,0.98,0.8571428571428571,0.8571428571428571,True,False
+HCP,direct,left,928,0.2,left pallidum,left thalamus,9,0,91,100,0.09,0.0,0.91,0.09,1.0,1.0,False,True
+HCP,direct,right,928,0.0,right striatum,right pallidum,2,98,0,100,0.02,0.98,0.0,1.0,0.02,0.98,True,True
+HCP,direct,right,928,0.0,right striatum,right thalamus,59,41,0,100,0.59,0.41,0.0,1.0,0.59,0.59,True,False
+HCP,direct,right,928,0.0,right pallidum,right thalamus,63,1,36,100,0.63,0.01,0.36,0.64,0.984375,0.984375,True,True
+HCP,direct,right,928,0.05,right striatum,right pallidum,2,98,0,100,0.02,0.98,0.0,1.0,0.02,0.98,True,True
+HCP,direct,right,928,0.05,right striatum,right thalamus,59,41,0,100,0.59,0.41,0.0,1.0,0.59,0.59,True,False
+HCP,direct,right,928,0.05,right pallidum,right thalamus,63,1,36,100,0.63,0.01,0.36,0.64,0.984375,0.984375,True,True
+HCP,direct,right,928,0.1,right striatum,right pallidum,2,98,0,100,0.02,0.98,0.0,1.0,0.02,0.98,True,True
+HCP,direct,right,928,0.1,right striatum,right thalamus,59,40,1,100,0.59,0.4,0.01,0.99,0.5959595959595959,0.5959595959595959,True,False
+HCP,direct,right,928,0.1,right pallidum,right thalamus,63,1,36,100,0.63,0.01,0.36,0.64,0.984375,0.984375,True,True
+HCP,direct,right,928,0.15,right striatum,right pallidum,2,98,0,100,0.02,0.98,0.0,1.0,0.02,0.98,True,True
+HCP,direct,right,928,0.15,right striatum,right thalamus,59,32,9,100,0.59,0.32,0.09,0.91,0.6483516483516483,0.6483516483516483,True,False
+HCP,direct,right,928,0.15,right pallidum,right thalamus,43,1,56,100,0.43,0.01,0.56,0.44,0.9772727272727273,0.9772727272727273,False,True
+HCP,direct,right,928,0.2,right striatum,right pallidum,2,98,0,100,0.02,0.98,0.0,1.0,0.02,0.98,True,True
+HCP,direct,right,928,0.2,right striatum,right thalamus,58,5,37,100,0.58,0.05,0.37,0.63,0.9206349206349206,0.9206349206349206,True,False
+HCP,direct,right,928,0.2,right pallidum,right thalamus,41,1,58,100,0.41,0.01,0.58,0.42,0.9761904761904762,0.9761904761904762,False,True
+HCP,indirect,left,928,0.0,left striatum,left pallidum,0,100,0,100,0.0,1.0,0.0,1.0,0.0,1.0,True,True
+HCP,indirect,left,928,0.0,left striatum,left thalamus,19,81,0,100,0.19,0.81,0.0,1.0,0.19,0.81,True,False
+HCP,indirect,left,928,0.0,left striatum,left ventral DC,4,22,74,100,0.04,0.22,0.74,0.26,0.15384615384615385,0.8461538461538461,False,False
+HCP,indirect,left,928,0.0,left pallidum,left thalamus,18,2,80,100,0.18,0.02,0.8,0.2,0.8999999999999999,0.8999999999999999,False,True
+HCP,indirect,left,928,0.0,left pallidum,left ventral DC,20,80,0,100,0.2,0.8,0.0,1.0,0.2,0.8,True,True
+HCP,indirect,left,928,0.0,left thalamus,left ventral DC,7,93,0,100,0.07,0.93,0.0,1.0,0.07,0.9299999999999999,True,False
+HCP,indirect,left,928,0.05,left striatum,left pallidum,0,100,0,100,0.0,1.0,0.0,1.0,0.0,1.0,True,True
+HCP,indirect,left,928,0.05,left striatum,left thalamus,19,81,0,100,0.19,0.81,0.0,1.0,0.19,0.81,True,False
+HCP,indirect,left,928,0.05,left striatum,left ventral DC,4,22,74,100,0.04,0.22,0.74,0.26,0.15384615384615385,0.8461538461538461,False,False
+HCP,indirect,left,928,0.05,left pallidum,left thalamus,18,2,80,100,0.18,0.02,0.8,0.2,0.8999999999999999,0.8999999999999999,False,True
+HCP,indirect,left,928,0.05,left pallidum,left ventral DC,20,80,0,100,0.2,0.8,0.0,1.0,0.2,0.8,True,True
+HCP,indirect,left,928,0.05,left thalamus,left ventral DC,7,93,0,100,0.07,0.93,0.0,1.0,0.07,0.9299999999999999,True,False
+HCP,indirect,left,928,0.1,left striatum,left pallidum,0,100,0,100,0.0,1.0,0.0,1.0,0.0,1.0,True,True
+HCP,indirect,left,928,0.1,left striatum,left thalamus,19,81,0,100,0.19,0.81,0.0,1.0,0.19,0.81,True,False
+HCP,indirect,left,928,0.1,left striatum,left ventral DC,4,11,85,100,0.04,0.11,0.85,0.15,0.26666666666666666,0.7333333333333334,False,False
+HCP,indirect,left,928,0.1,left pallidum,left thalamus,16,1,83,100,0.16,0.01,0.83,0.17,0.9411764705882353,0.9411764705882353,False,True
+HCP,indirect,left,928,0.1,left pallidum,left ventral DC,20,80,0,100,0.2,0.8,0.0,1.0,0.2,0.8,True,True
+HCP,indirect,left,928,0.1,left thalamus,left ventral DC,7,93,0,100,0.07,0.93,0.0,1.0,0.07,0.9299999999999999,True,False
+HCP,indirect,left,928,0.15,left striatum,left pallidum,0,100,0,100,0.0,1.0,0.0,1.0,0.0,1.0,True,True
+HCP,indirect,left,928,0.15,left striatum,left thalamus,19,80,1,100,0.19,0.8,0.01,0.99,0.19191919191919193,0.8080808080808081,True,False
+HCP,indirect,left,928,0.15,left striatum,left ventral DC,3,6,91,100,0.03,0.06,0.91,0.09,0.3333333333333333,0.6666666666666667,False,False
+HCP,indirect,left,928,0.15,left pallidum,left thalamus,11,0,89,100,0.11,0.0,0.89,0.11,1.0,1.0,False,True
+HCP,indirect,left,928,0.15,left pallidum,left ventral DC,20,80,0,100,0.2,0.8,0.0,1.0,0.2,0.8,True,True
+HCP,indirect,left,928,0.15,left thalamus,left ventral DC,7,93,0,100,0.07,0.93,0.0,1.0,0.07,0.9299999999999999,True,False
+HCP,indirect,left,928,0.2,left striatum,left pallidum,0,100,0,100,0.0,1.0,0.0,1.0,0.0,1.0,True,True
+HCP,indirect,left,928,0.2,left striatum,left thalamus,19,70,11,100,0.19,0.7,0.11,0.89,0.21348314606741572,0.7865168539325843,True,False
+HCP,indirect,left,928,0.2,left striatum,left ventral DC,3,2,95,100,0.03,0.02,0.95,0.05,0.6,0.6,False,False
+HCP,indirect,left,928,0.2,left pallidum,left thalamus,4,0,96,100,0.04,0.0,0.96,0.04,1.0,1.0,False,True
+HCP,indirect,left,928,0.2,left pallidum,left ventral DC,20,80,0,100,0.2,0.8,0.0,1.0,0.2,0.8,True,True
+HCP,indirect,left,928,0.2,left thalamus,left ventral DC,7,93,0,100,0.07,0.93,0.0,1.0,0.07,0.9299999999999999,True,False
+HCP,indirect,right,928,0.0,right striatum,right pallidum,5,95,0,100,0.05,0.95,0.0,1.0,0.05,0.95,True,True
+HCP,indirect,right,928,0.0,right striatum,right thalamus,71,29,0,100,0.71,0.29,0.0,1.0,0.71,0.71,True,False
+HCP,indirect,right,928,0.0,right striatum,right ventral DC,14,14,72,100,0.14,0.14,0.72,0.28,0.5,0.5,False,False
+HCP,indirect,right,928,0.0,right pallidum,right thalamus,67,2,31,100,0.67,0.02,0.31,0.69,0.9710144927536233,0.9710144927536233,True,True
+HCP,indirect,right,928,0.0,right pallidum,right ventral DC,79,21,0,100,0.79,0.21,0.0,1.0,0.79,0.79,True,True
+HCP,indirect,right,928,0.0,right thalamus,right ventral DC,38,62,0,100,0.38,0.62,0.0,1.0,0.38,0.62,True,False
+HCP,indirect,right,928,0.05,right striatum,right pallidum,5,95,0,100,0.05,0.95,0.0,1.0,0.05,0.95,True,True
+HCP,indirect,right,928,0.05,right striatum,right thalamus,71,29,0,100,0.71,0.29,0.0,1.0,0.71,0.71,True,False
+HCP,indirect,right,928,0.05,right striatum,right ventral DC,14,14,72,100,0.14,0.14,0.72,0.28,0.5,0.5,False,False
+HCP,indirect,right,928,0.05,right pallidum,right thalamus,67,2,31,100,0.67,0.02,0.31,0.69,0.9710144927536233,0.9710144927536233,True,True
+HCP,indirect,right,928,0.05,right pallidum,right ventral DC,79,21,0,100,0.79,0.21,0.0,1.0,0.79,0.79,True,True
+HCP,indirect,right,928,0.05,right thalamus,right ventral DC,38,62,0,100,0.38,0.62,0.0,1.0,0.38,0.62,True,False
+HCP,indirect,right,928,0.1,right striatum,right pallidum,5,95,0,100,0.05,0.95,0.0,1.0,0.05,0.95,True,True
+HCP,indirect,right,928,0.1,right striatum,right thalamus,71,28,1,100,0.71,0.28,0.01,0.99,0.7171717171717171,0.7171717171717171,True,False
+HCP,indirect,right,928,0.1,right striatum,right ventral DC,14,5,81,100,0.14,0.05,0.81,0.19,0.736842105263158,0.736842105263158,False,False
+HCP,indirect,right,928,0.1,right pallidum,right thalamus,66,0,34,100,0.66,0.0,0.34,0.66,1.0,1.0,True,True
+HCP,indirect,right,928,0.1,right pallidum,right ventral DC,79,21,0,100,0.79,0.21,0.0,1.0,0.79,0.79,True,True
+HCP,indirect,right,928,0.1,right thalamus,right ventral DC,38,62,0,100,0.38,0.62,0.0,1.0,0.38,0.62,True,False
+HCP,indirect,right,928,0.15,right striatum,right pallidum,5,95,0,100,0.05,0.95,0.0,1.0,0.05,0.95,True,True
+HCP,indirect,right,928,0.15,right striatum,right thalamus,70,23,7,100,0.7,0.23,0.07,0.93,0.7526881720430106,0.7526881720430106,True,False
+HCP,indirect,right,928,0.15,right striatum,right ventral DC,2,4,94,100,0.02,0.04,0.94,0.06,0.33333333333333337,0.6666666666666666,False,False
+HCP,indirect,right,928,0.15,right pallidum,right thalamus,37,0,63,100,0.37,0.0,0.63,0.37,1.0,1.0,False,True
+HCP,indirect,right,928,0.15,right pallidum,right ventral DC,79,21,0,100,0.79,0.21,0.0,1.0,0.79,0.79,True,True
+HCP,indirect,right,928,0.15,right thalamus,right ventral DC,38,62,0,100,0.38,0.62,0.0,1.0,0.38,0.62,True,False
+HCP,indirect,right,928,0.2,right striatum,right pallidum,5,95,0,100,0.05,0.95,0.0,1.0,0.05,0.95,True,True
+HCP,indirect,right,928,0.2,right striatum,right thalamus,61,4,35,100,0.61,0.04,0.35,0.65,0.9384615384615385,0.9384615384615385,True,False
+HCP,indirect,right,928,0.2,right striatum,right ventral DC,1,4,95,100,0.01,0.04,0.95,0.05,0.19999999999999998,0.8,False,False
+HCP,indirect,right,928,0.2,right pallidum,right thalamus,24,0,76,100,0.24,0.0,0.76,0.24,1.0,1.0,False,True
+HCP,indirect,right,928,0.2,right pallidum,right ventral DC,79,21,0,100,0.79,0.21,0.0,1.0,0.79,0.79,True,True
+HCP,indirect,right,928,0.2,right thalamus,right ventral DC,38,62,0,100,0.38,0.62,0.0,1.0,0.38,0.62,True,False
+1,direct,left,223,0.0,left striatum,left pallidum,23,71,6,100,0.23,0.71,0.06,0.94,0.2446808510638298,0.7553191489361701,True,True
+1,direct,left,223,0.0,left striatum,left thalamus,6,51,43,100,0.06,0.51,0.43,0.57,0.10526315789473685,0.8947368421052632,True,False
+1,direct,left,223,0.0,left pallidum,left thalamus,53,47,0,100,0.53,0.47,0.0,1.0,0.53,0.53,True,True
+1,direct,left,223,0.05,left striatum,left pallidum,23,71,6,100,0.23,0.71,0.06,0.94,0.2446808510638298,0.7553191489361701,True,True
+1,direct,left,223,0.05,left striatum,left thalamus,6,51,43,100,0.06,0.51,0.43,0.57,0.10526315789473685,0.8947368421052632,True,False
+1,direct,left,223,0.05,left pallidum,left thalamus,53,47,0,100,0.53,0.47,0.0,1.0,0.53,0.53,True,True
+1,direct,left,223,0.1,left striatum,left pallidum,23,71,6,100,0.23,0.71,0.06,0.94,0.2446808510638298,0.7553191489361701,True,True
+1,direct,left,223,0.1,left striatum,left thalamus,6,51,43,100,0.06,0.51,0.43,0.57,0.10526315789473685,0.8947368421052632,True,False
+1,direct,left,223,0.1,left pallidum,left thalamus,53,47,0,100,0.53,0.47,0.0,1.0,0.53,0.53,True,True
+1,direct,left,223,0.15,left striatum,left pallidum,23,71,6,100,0.23,0.71,0.06,0.94,0.2446808510638298,0.7553191489361701,True,True
+1,direct,left,223,0.15,left striatum,left thalamus,5,51,44,100,0.05,0.51,0.44,0.56,0.08928571428571429,0.9107142857142857,True,False
+1,direct,left,223,0.15,left pallidum,left thalamus,53,47,0,100,0.53,0.47,0.0,1.0,0.53,0.53,True,True
+1,direct,left,223,0.2,left striatum,left pallidum,22,67,11,100,0.22,0.67,0.11,0.89,0.24719101123595505,0.752808988764045,True,True
+1,direct,left,223,0.2,left striatum,left thalamus,5,39,56,100,0.05,0.39,0.56,0.44,0.11363636363636365,0.8863636363636364,False,False
+1,direct,left,223,0.2,left pallidum,left thalamus,53,47,0,100,0.53,0.47,0.0,1.0,0.53,0.53,True,True
+1,direct,right,223,0.0,right striatum,right pallidum,83,17,0,100,0.83,0.17,0.0,1.0,0.83,0.83,True,True
+1,direct,right,223,0.0,right striatum,right thalamus,22,77,1,100,0.22,0.77,0.01,0.99,0.22222222222222224,0.7777777777777778,True,False
+1,direct,right,223,0.0,right pallidum,right thalamus,18,82,0,100,0.18,0.82,0.0,1.0,0.18,0.8200000000000001,True,True
+1,direct,right,223,0.05,right striatum,right pallidum,83,17,0,100,0.83,0.17,0.0,1.0,0.83,0.83,True,True
+1,direct,right,223,0.05,right striatum,right thalamus,22,77,1,100,0.22,0.77,0.01,0.99,0.22222222222222224,0.7777777777777778,True,False
+1,direct,right,223,0.05,right pallidum,right thalamus,18,82,0,100,0.18,0.82,0.0,1.0,0.18,0.8200000000000001,True,True
+1,direct,right,223,0.1,right striatum,right pallidum,83,17,0,100,0.83,0.17,0.0,1.0,0.83,0.83,True,True
+1,direct,right,223,0.1,right striatum,right thalamus,22,77,1,100,0.22,0.77,0.01,0.99,0.22222222222222224,0.7777777777777778,True,False
+1,direct,right,223,0.1,right pallidum,right thalamus,18,82,0,100,0.18,0.82,0.0,1.0,0.18,0.8200000000000001,True,True
+1,direct,right,223,0.15,right striatum,right pallidum,83,17,0,100,0.83,0.17,0.0,1.0,0.83,0.83,True,True
+1,direct,right,223,0.15,right striatum,right thalamus,20,77,3,100,0.2,0.77,0.03,0.97,0.2061855670103093,0.7938144329896907,True,False
+1,direct,right,223,0.15,right pallidum,right thalamus,18,82,0,100,0.18,0.82,0.0,1.0,0.18,0.8200000000000001,True,True
+1,direct,right,223,0.2,right striatum,right pallidum,83,17,0,100,0.83,0.17,0.0,1.0,0.83,0.83,True,True
+1,direct,right,223,0.2,right striatum,right thalamus,20,75,5,100,0.2,0.75,0.05,0.95,0.2105263157894737,0.7894736842105263,True,False
+1,direct,right,223,0.2,right pallidum,right thalamus,18,82,0,100,0.18,0.82,0.0,1.0,0.18,0.8200000000000001,True,True
+1,indirect,left,223,0.0,left striatum,left pallidum,42,58,0,100,0.42,0.58,0.0,1.0,0.42,0.5800000000000001,True,True
+1,indirect,left,223,0.0,left striatum,left thalamus,31,62,7,100,0.31,0.62,0.07,0.93,0.3333333333333333,0.6666666666666667,True,False
+1,indirect,left,223,0.0,left striatum,left ventral DC,27,49,24,100,0.27,0.49,0.24,0.76,0.35526315789473684,0.6447368421052632,True,False
+1,indirect,left,223,0.0,left pallidum,left thalamus,21,76,3,100,0.21,0.76,0.03,0.97,0.21649484536082475,0.7835051546391752,True,True
+1,indirect,left,223,0.0,left pallidum,left ventral DC,23,68,9,100,0.23,0.68,0.09,0.91,0.25274725274725274,0.7472527472527473,True,True
+1,indirect,left,223,0.0,left thalamus,left ventral DC,41,59,0,100,0.41,0.59,0.0,1.0,0.41,0.5900000000000001,True,False
+1,indirect,left,223,0.05,left striatum,left pallidum,42,58,0,100,0.42,0.58,0.0,1.0,0.42,0.5800000000000001,True,True
+1,indirect,left,223,0.05,left striatum,left thalamus,31,62,7,100,0.31,0.62,0.07,0.93,0.3333333333333333,0.6666666666666667,True,False
+1,indirect,left,223,0.05,left striatum,left ventral DC,27,49,24,100,0.27,0.49,0.24,0.76,0.35526315789473684,0.6447368421052632,True,False
+1,indirect,left,223,0.05,left pallidum,left thalamus,21,76,3,100,0.21,0.76,0.03,0.97,0.21649484536082475,0.7835051546391752,True,True
+1,indirect,left,223,0.05,left pallidum,left ventral DC,23,68,9,100,0.23,0.68,0.09,0.91,0.25274725274725274,0.7472527472527473,True,True
+1,indirect,left,223,0.05,left thalamus,left ventral DC,41,59,0,100,0.41,0.59,0.0,1.0,0.41,0.5900000000000001,True,False
+1,indirect,left,223,0.1,left striatum,left pallidum,42,58,0,100,0.42,0.58,0.0,1.0,0.42,0.5800000000000001,True,True
+1,indirect,left,223,0.1,left striatum,left thalamus,31,62,7,100,0.31,0.62,0.07,0.93,0.3333333333333333,0.6666666666666667,True,False
+1,indirect,left,223,0.1,left striatum,left ventral DC,27,49,24,100,0.27,0.49,0.24,0.76,0.35526315789473684,0.6447368421052632,True,False
+1,indirect,left,223,0.1,left pallidum,left thalamus,21,76,3,100,0.21,0.76,0.03,0.97,0.21649484536082475,0.7835051546391752,True,True
+1,indirect,left,223,0.1,left pallidum,left ventral DC,23,68,9,100,0.23,0.68,0.09,0.91,0.25274725274725274,0.7472527472527473,True,True
+1,indirect,left,223,0.1,left thalamus,left ventral DC,41,59,0,100,0.41,0.59,0.0,1.0,0.41,0.5900000000000001,True,False
+1,indirect,left,223,0.15,left striatum,left pallidum,40,58,2,100,0.4,0.58,0.02,0.98,0.40816326530612246,0.5918367346938775,True,True
+1,indirect,left,223,0.15,left striatum,left thalamus,30,61,9,100,0.3,0.61,0.09,0.91,0.32967032967032966,0.6703296703296704,True,False
+1,indirect,left,223,0.15,left striatum,left ventral DC,23,47,30,100,0.23,0.47,0.3,0.7,0.3285714285714286,0.6714285714285714,True,False
+1,indirect,left,223,0.15,left pallidum,left thalamus,21,76,3,100,0.21,0.76,0.03,0.97,0.21649484536082475,0.7835051546391752,True,True
+1,indirect,left,223,0.15,left pallidum,left ventral DC,19,67,14,100,0.19,0.67,0.14,0.86,0.22093023255813954,0.7790697674418605,True,True
+1,indirect,left,223,0.15,left thalamus,left ventral DC,41,59,0,100,0.41,0.59,0.0,1.0,0.41,0.5900000000000001,True,False
+1,indirect,left,223,0.2,left striatum,left pallidum,36,58,6,100,0.36,0.58,0.06,0.94,0.3829787234042553,0.6170212765957447,True,True
+1,indirect,left,223,0.2,left striatum,left thalamus,22,54,24,100,0.22,0.54,0.24,0.76,0.2894736842105263,0.7105263157894737,True,False
+1,indirect,left,223,0.2,left striatum,left ventral DC,15,44,41,100,0.15,0.44,0.41,0.59,0.2542372881355932,0.7457627118644068,True,False
+1,indirect,left,223,0.2,left pallidum,left thalamus,19,73,8,100,0.19,0.73,0.08,0.92,0.20652173913043478,0.7934782608695652,True,True
+1,indirect,left,223,0.2,left pallidum,left ventral DC,14,65,21,100,0.14,0.65,0.21,0.79,0.17721518987341772,0.8227848101265822,True,True
+1,indirect,left,223,0.2,left thalamus,left ventral DC,41,59,0,100,0.41,0.59,0.0,1.0,0.41,0.5900000000000001,True,False
+1,indirect,right,223,0.0,right striatum,right pallidum,91,9,0,100,0.91,0.09,0.0,1.0,0.91,0.91,True,True
+1,indirect,right,223,0.0,right striatum,right thalamus,30,69,1,100,0.3,0.69,0.01,0.99,0.30303030303030304,0.696969696969697,True,False
+1,indirect,right,223,0.0,right striatum,right ventral DC,27,12,61,100,0.27,0.12,0.61,0.39,0.6923076923076923,0.6923076923076923,False,False
+1,indirect,right,223,0.0,right pallidum,right thalamus,12,87,1,100,0.12,0.87,0.01,0.99,0.12121212121212122,0.8787878787878788,True,True
+1,indirect,right,223,0.0,right pallidum,right ventral DC,12,81,7,100,0.12,0.81,0.07,0.93,0.12903225806451613,0.8709677419354839,True,True
+1,indirect,right,223,0.0,right thalamus,right ventral DC,56,44,0,100,0.56,0.44,0.0,1.0,0.56,0.56,True,False
+1,indirect,right,223,0.05,right striatum,right pallidum,91,9,0,100,0.91,0.09,0.0,1.0,0.91,0.91,True,True
+1,indirect,right,223,0.05,right striatum,right thalamus,30,69,1,100,0.3,0.69,0.01,0.99,0.30303030303030304,0.696969696969697,True,False
+1,indirect,right,223,0.05,right striatum,right ventral DC,27,12,61,100,0.27,0.12,0.61,0.39,0.6923076923076923,0.6923076923076923,False,False
+1,indirect,right,223,0.05,right pallidum,right thalamus,12,87,1,100,0.12,0.87,0.01,0.99,0.12121212121212122,0.8787878787878788,True,True
+1,indirect,right,223,0.05,right pallidum,right ventral DC,12,81,7,100,0.12,0.81,0.07,0.93,0.12903225806451613,0.8709677419354839,True,True
+1,indirect,right,223,0.05,right thalamus,right ventral DC,56,44,0,100,0.56,0.44,0.0,1.0,0.56,0.56,True,False
+1,indirect,right,223,0.1,right striatum,right pallidum,91,9,0,100,0.91,0.09,0.0,1.0,0.91,0.91,True,True
+1,indirect,right,223,0.1,right striatum,right thalamus,30,69,1,100,0.3,0.69,0.01,0.99,0.30303030303030304,0.696969696969697,True,False
+1,indirect,right,223,0.1,right striatum,right ventral DC,27,12,61,100,0.27,0.12,0.61,0.39,0.6923076923076923,0.6923076923076923,False,False
+1,indirect,right,223,0.1,right pallidum,right thalamus,12,87,1,100,0.12,0.87,0.01,0.99,0.12121212121212122,0.8787878787878788,True,True
+1,indirect,right,223,0.1,right pallidum,right ventral DC,12,81,7,100,0.12,0.81,0.07,0.93,0.12903225806451613,0.8709677419354839,True,True
+1,indirect,right,223,0.1,right thalamus,right ventral DC,56,44,0,100,0.56,0.44,0.0,1.0,0.56,0.56,True,False
+1,indirect,right,223,0.15,right striatum,right pallidum,91,9,0,100,0.91,0.09,0.0,1.0,0.91,0.91,True,True
+1,indirect,right,223,0.15,right striatum,right thalamus,30,69,1,100,0.3,0.69,0.01,0.99,0.30303030303030304,0.696969696969697,True,False
+1,indirect,right,223,0.15,right striatum,right ventral DC,27,11,62,100,0.27,0.11,0.62,0.38,0.7105263157894737,0.7105263157894737,False,False
+1,indirect,right,223,0.15,right pallidum,right thalamus,12,86,2,100,0.12,0.86,0.02,0.98,0.12244897959183673,0.8775510204081632,True,True
+1,indirect,right,223,0.15,right pallidum,right ventral DC,12,79,9,100,0.12,0.79,0.09,0.91,0.13186813186813187,0.8681318681318682,True,True
+1,indirect,right,223,0.15,right thalamus,right ventral DC,56,44,0,100,0.56,0.44,0.0,1.0,0.56,0.56,True,False
+1,indirect,right,223,0.2,right striatum,right pallidum,91,9,0,100,0.91,0.09,0.0,1.0,0.91,0.91,True,True
+1,indirect,right,223,0.2,right striatum,right thalamus,27,68,5,100,0.27,0.68,0.05,0.95,0.2842105263157895,0.7157894736842105,True,False
+1,indirect,right,223,0.2,right striatum,right ventral DC,27,6,67,100,0.27,0.06,0.67,0.33,0.8181818181818182,0.8181818181818182,False,False
+1,indirect,right,223,0.2,right pallidum,right thalamus,12,77,11,100,0.12,0.77,0.11,0.89,0.1348314606741573,0.8651685393258427,True,True
+1,indirect,right,223,0.2,right pallidum,right ventral DC,11,69,20,100,0.11,0.69,0.2,0.8,0.13749999999999998,0.8625,True,True
+1,indirect,right,223,0.2,right thalamus,right ventral DC,56,44,0,100,0.56,0.44,0.0,1.0,0.56,0.56,True,False
+2,direct,left,82,0.0,left striatum,left pallidum,36,24,40,100,0.36,0.24,0.4,0.6,0.6,0.6,True,True
+2,direct,left,82,0.0,left striatum,left thalamus,41,59,0,100,0.41,0.59,0.0,1.0,0.41,0.5900000000000001,True,False
+2,direct,left,82,0.0,left pallidum,left thalamus,59,33,8,100,0.59,0.33,0.08,0.92,0.6413043478260869,0.6413043478260869,True,True
+2,direct,left,82,0.05,left striatum,left pallidum,36,24,40,100,0.36,0.24,0.4,0.6,0.6,0.6,True,True
+2,direct,left,82,0.05,left striatum,left thalamus,41,59,0,100,0.41,0.59,0.0,1.0,0.41,0.5900000000000001,True,False
+2,direct,left,82,0.05,left pallidum,left thalamus,59,33,8,100,0.59,0.33,0.08,0.92,0.6413043478260869,0.6413043478260869,True,True
+2,direct,left,82,0.1,left striatum,left pallidum,36,24,40,100,0.36,0.24,0.4,0.6,0.6,0.6,True,True
+2,direct,left,82,0.1,left striatum,left thalamus,41,59,0,100,0.41,0.59,0.0,1.0,0.41,0.5900000000000001,True,False
+2,direct,left,82,0.1,left pallidum,left thalamus,59,33,8,100,0.59,0.33,0.08,0.92,0.6413043478260869,0.6413043478260869,True,True
+2,direct,left,82,0.15,left striatum,left pallidum,36,24,40,100,0.36,0.24,0.4,0.6,0.6,0.6,True,True
+2,direct,left,82,0.15,left striatum,left thalamus,41,59,0,100,0.41,0.59,0.0,1.0,0.41,0.5900000000000001,True,False
+2,direct,left,82,0.15,left pallidum,left thalamus,59,33,8,100,0.59,0.33,0.08,0.92,0.6413043478260869,0.6413043478260869,True,True
+2,direct,left,82,0.2,left striatum,left pallidum,36,24,40,100,0.36,0.24,0.4,0.6,0.6,0.6,True,True
+2,direct,left,82,0.2,left striatum,left thalamus,41,59,0,100,0.41,0.59,0.0,1.0,0.41,0.5900000000000001,True,False
+2,direct,left,82,0.2,left pallidum,left thalamus,58,33,9,100,0.58,0.33,0.09,0.91,0.6373626373626373,0.6373626373626373,True,True
+2,direct,right,82,0.0,right striatum,right pallidum,57,39,4,100,0.57,0.39,0.04,0.96,0.59375,0.59375,True,True
+2,direct,right,82,0.0,right striatum,right thalamus,52,31,17,100,0.52,0.31,0.17,0.83,0.6265060240963856,0.6265060240963856,True,False
+2,direct,right,82,0.0,right pallidum,right thalamus,26,74,0,100,0.26,0.74,0.0,1.0,0.26,0.74,True,True
+2,direct,right,82,0.05,right striatum,right pallidum,57,39,4,100,0.57,0.39,0.04,0.96,0.59375,0.59375,True,True
+2,direct,right,82,0.05,right striatum,right thalamus,52,31,17,100,0.52,0.31,0.17,0.83,0.6265060240963856,0.6265060240963856,True,False
+2,direct,right,82,0.05,right pallidum,right thalamus,26,74,0,100,0.26,0.74,0.0,1.0,0.26,0.74,True,True
+2,direct,right,82,0.1,right striatum,right pallidum,57,39,4,100,0.57,0.39,0.04,0.96,0.59375,0.59375,True,True
+2,direct,right,82,0.1,right striatum,right thalamus,52,31,17,100,0.52,0.31,0.17,0.83,0.6265060240963856,0.6265060240963856,True,False
+2,direct,right,82,0.1,right pallidum,right thalamus,26,74,0,100,0.26,0.74,0.0,1.0,0.26,0.74,True,True
+2,direct,right,82,0.15,right striatum,right pallidum,57,39,4,100,0.57,0.39,0.04,0.96,0.59375,0.59375,True,True
+2,direct,right,82,0.15,right striatum,right thalamus,52,31,17,100,0.52,0.31,0.17,0.83,0.6265060240963856,0.6265060240963856,True,False
+2,direct,right,82,0.15,right pallidum,right thalamus,26,74,0,100,0.26,0.74,0.0,1.0,0.26,0.74,True,True
+2,direct,right,82,0.2,right striatum,right pallidum,57,39,4,100,0.57,0.39,0.04,0.96,0.59375,0.59375,True,True
+2,direct,right,82,0.2,right striatum,right thalamus,52,31,17,100,0.52,0.31,0.17,0.83,0.6265060240963856,0.6265060240963856,True,False
+2,direct,right,82,0.2,right pallidum,right thalamus,26,74,0,100,0.26,0.74,0.0,1.0,0.26,0.74,True,True
+2,indirect,left,82,0.0,left striatum,left pallidum,28,27,45,100,0.28,0.27,0.45,0.55,0.5090909090909091,0.5090909090909091,True,True
+2,indirect,left,82,0.0,left striatum,left thalamus,39,51,10,100,0.39,0.51,0.1,0.9,0.43333333333333335,0.5666666666666667,True,False
+2,indirect,left,82,0.0,left striatum,left ventral DC,39,27,34,100,0.39,0.27,0.34,0.66,0.5909090909090909,0.5909090909090909,True,False
+2,indirect,left,82,0.0,left pallidum,left thalamus,55,17,28,100,0.55,0.17,0.28,0.72,0.763888888888889,0.763888888888889,True,True
+2,indirect,left,82,0.0,left pallidum,left ventral DC,19,56,25,100,0.19,0.56,0.25,0.75,0.25333333333333335,0.7466666666666666,True,True
+2,indirect,left,82,0.0,left thalamus,left ventral DC,25,75,0,100,0.25,0.75,0.0,1.0,0.25,0.75,True,False
+2,indirect,left,82,0.05,left striatum,left pallidum,28,27,45,100,0.28,0.27,0.45,0.55,0.5090909090909091,0.5090909090909091,True,True
+2,indirect,left,82,0.05,left striatum,left thalamus,39,51,10,100,0.39,0.51,0.1,0.9,0.43333333333333335,0.5666666666666667,True,False
+2,indirect,left,82,0.05,left striatum,left ventral DC,39,27,34,100,0.39,0.27,0.34,0.66,0.5909090909090909,0.5909090909090909,True,False
+2,indirect,left,82,0.05,left pallidum,left thalamus,55,17,28,100,0.55,0.17,0.28,0.72,0.763888888888889,0.763888888888889,True,True
+2,indirect,left,82,0.05,left pallidum,left ventral DC,19,56,25,100,0.19,0.56,0.25,0.75,0.25333333333333335,0.7466666666666666,True,True
+2,indirect,left,82,0.05,left thalamus,left ventral DC,25,75,0,100,0.25,0.75,0.0,1.0,0.25,0.75,True,False
+2,indirect,left,82,0.1,left striatum,left pallidum,28,27,45,100,0.28,0.27,0.45,0.55,0.5090909090909091,0.5090909090909091,True,True
+2,indirect,left,82,0.1,left striatum,left thalamus,39,51,10,100,0.39,0.51,0.1,0.9,0.43333333333333335,0.5666666666666667,True,False
+2,indirect,left,82,0.1,left striatum,left ventral DC,39,27,34,100,0.39,0.27,0.34,0.66,0.5909090909090909,0.5909090909090909,True,False
+2,indirect,left,82,0.1,left pallidum,left thalamus,55,17,28,100,0.55,0.17,0.28,0.72,0.763888888888889,0.763888888888889,True,True
+2,indirect,left,82,0.1,left pallidum,left ventral DC,19,56,25,100,0.19,0.56,0.25,0.75,0.25333333333333335,0.7466666666666666,True,True
+2,indirect,left,82,0.1,left thalamus,left ventral DC,25,75,0,100,0.25,0.75,0.0,1.0,0.25,0.75,True,False
+2,indirect,left,82,0.15,left striatum,left pallidum,28,27,45,100,0.28,0.27,0.45,0.55,0.5090909090909091,0.5090909090909091,True,True
+2,indirect,left,82,0.15,left striatum,left thalamus,38,51,11,100,0.38,0.51,0.11,0.89,0.42696629213483145,0.5730337078651686,True,False
+2,indirect,left,82,0.15,left striatum,left ventral DC,39,27,34,100,0.39,0.27,0.34,0.66,0.5909090909090909,0.5909090909090909,True,False
+2,indirect,left,82,0.15,left pallidum,left thalamus,54,17,29,100,0.54,0.17,0.29,0.71,0.7605633802816902,0.7605633802816902,True,True
+2,indirect,left,82,0.15,left pallidum,left ventral DC,18,56,26,100,0.18,0.56,0.26,0.74,0.24324324324324323,0.7567567567567568,True,True
+2,indirect,left,82,0.15,left thalamus,left ventral DC,25,75,0,100,0.25,0.75,0.0,1.0,0.25,0.75,True,False
+2,indirect,left,82,0.2,left striatum,left pallidum,27,26,47,100,0.27,0.26,0.47,0.53,0.5094339622641509,0.5094339622641509,True,True
+2,indirect,left,82,0.2,left striatum,left thalamus,34,51,15,100,0.34,0.51,0.15,0.85,0.4,0.6,True,False
+2,indirect,left,82,0.2,left striatum,left ventral DC,38,25,37,100,0.38,0.25,0.37,0.63,0.6031746031746031,0.6031746031746031,True,False
+2,indirect,left,82,0.2,left pallidum,left thalamus,45,17,38,100,0.45,0.17,0.38,0.62,0.7258064516129032,0.7258064516129032,True,True
+2,indirect,left,82,0.2,left pallidum,left ventral DC,18,56,26,100,0.18,0.56,0.26,0.74,0.24324324324324323,0.7567567567567568,True,True
+2,indirect,left,82,0.2,left thalamus,left ventral DC,25,75,0,100,0.25,0.75,0.0,1.0,0.25,0.75,True,False
+2,indirect,right,82,0.0,right striatum,right pallidum,56,35,9,100,0.56,0.35,0.09,0.91,0.6153846153846154,0.6153846153846154,True,True
+2,indirect,right,82,0.0,right striatum,right thalamus,51,32,17,100,0.51,0.32,0.17,0.83,0.6144578313253013,0.6144578313253013,True,False
+2,indirect,right,82,0.0,right striatum,right ventral DC,52,26,22,100,0.52,0.26,0.22,0.78,0.6666666666666666,0.6666666666666666,True,False
+2,indirect,right,82,0.0,right pallidum,right thalamus,27,73,0,100,0.27,0.73,0.0,1.0,0.27,0.73,True,True
+2,indirect,right,82,0.0,right pallidum,right ventral DC,60,32,8,100,0.6,0.32,0.08,0.92,0.6521739130434782,0.6521739130434782,True,True
+2,indirect,right,82,0.0,right thalamus,right ventral DC,56,22,22,100,0.56,0.22,0.22,0.78,0.717948717948718,0.717948717948718,True,False
+2,indirect,right,82,0.05,right striatum,right pallidum,56,35,9,100,0.56,0.35,0.09,0.91,0.6153846153846154,0.6153846153846154,True,True
+2,indirect,right,82,0.05,right striatum,right thalamus,51,32,17,100,0.51,0.32,0.17,0.83,0.6144578313253013,0.6144578313253013,True,False
+2,indirect,right,82,0.05,right striatum,right ventral DC,52,26,22,100,0.52,0.26,0.22,0.78,0.6666666666666666,0.6666666666666666,True,False
+2,indirect,right,82,0.05,right pallidum,right thalamus,27,73,0,100,0.27,0.73,0.0,1.0,0.27,0.73,True,True
+2,indirect,right,82,0.05,right pallidum,right ventral DC,60,32,8,100,0.6,0.32,0.08,0.92,0.6521739130434782,0.6521739130434782,True,True
+2,indirect,right,82,0.05,right thalamus,right ventral DC,56,22,22,100,0.56,0.22,0.22,0.78,0.717948717948718,0.717948717948718,True,False
+2,indirect,right,82,0.1,right striatum,right pallidum,56,35,9,100,0.56,0.35,0.09,0.91,0.6153846153846154,0.6153846153846154,True,True
+2,indirect,right,82,0.1,right striatum,right thalamus,51,32,17,100,0.51,0.32,0.17,0.83,0.6144578313253013,0.6144578313253013,True,False
+2,indirect,right,82,0.1,right striatum,right ventral DC,52,26,22,100,0.52,0.26,0.22,0.78,0.6666666666666666,0.6666666666666666,True,False
+2,indirect,right,82,0.1,right pallidum,right thalamus,27,73,0,100,0.27,0.73,0.0,1.0,0.27,0.73,True,True
+2,indirect,right,82,0.1,right pallidum,right ventral DC,60,32,8,100,0.6,0.32,0.08,0.92,0.6521739130434782,0.6521739130434782,True,True
+2,indirect,right,82,0.1,right thalamus,right ventral DC,56,22,22,100,0.56,0.22,0.22,0.78,0.717948717948718,0.717948717948718,True,False
+2,indirect,right,82,0.15,right striatum,right pallidum,56,35,9,100,0.56,0.35,0.09,0.91,0.6153846153846154,0.6153846153846154,True,True
+2,indirect,right,82,0.15,right striatum,right thalamus,51,32,17,100,0.51,0.32,0.17,0.83,0.6144578313253013,0.6144578313253013,True,False
+2,indirect,right,82,0.15,right striatum,right ventral DC,52,26,22,100,0.52,0.26,0.22,0.78,0.6666666666666666,0.6666666666666666,True,False
+2,indirect,right,82,0.15,right pallidum,right thalamus,27,73,0,100,0.27,0.73,0.0,1.0,0.27,0.73,True,True
+2,indirect,right,82,0.15,right pallidum,right ventral DC,60,32,8,100,0.6,0.32,0.08,0.92,0.6521739130434782,0.6521739130434782,True,True
+2,indirect,right,82,0.15,right thalamus,right ventral DC,56,22,22,100,0.56,0.22,0.22,0.78,0.717948717948718,0.717948717948718,True,False
+2,indirect,right,82,0.2,right striatum,right pallidum,50,35,15,100,0.5,0.35,0.15,0.85,0.5882352941176471,0.5882352941176471,True,True
+2,indirect,right,82,0.2,right striatum,right thalamus,51,32,17,100,0.51,0.32,0.17,0.83,0.6144578313253013,0.6144578313253013,True,False
+2,indirect,right,82,0.2,right striatum,right ventral DC,52,23,25,100,0.52,0.23,0.25,0.75,0.6933333333333334,0.6933333333333334,True,False
+2,indirect,right,82,0.2,right pallidum,right thalamus,27,73,0,100,0.27,0.73,0.0,1.0,0.27,0.73,True,True
+2,indirect,right,82,0.2,right pallidum,right ventral DC,60,29,11,100,0.6,0.29,0.11,0.89,0.6741573033707865,0.6741573033707865,True,True
+2,indirect,right,82,0.2,right thalamus,right ventral DC,55,22,23,100,0.55,0.22,0.23,0.77,0.7142857142857143,0.7142857142857143,True,False
+3,direct,left,21,0.0,left striatum,left pallidum,48,28,24,100,0.48,0.28,0.24,0.76,0.631578947368421,0.631578947368421,True,True
+3,direct,left,21,0.0,left striatum,left thalamus,15,30,55,100,0.15,0.3,0.55,0.45,0.3333333333333333,0.6666666666666667,False,False
+3,direct,left,21,0.0,left pallidum,left thalamus,35,59,6,100,0.35,0.59,0.06,0.94,0.3723404255319149,0.6276595744680851,True,True
+3,direct,left,21,0.05,left striatum,left pallidum,48,28,24,100,0.48,0.28,0.24,0.76,0.631578947368421,0.631578947368421,True,True
+3,direct,left,21,0.05,left striatum,left thalamus,15,30,55,100,0.15,0.3,0.55,0.45,0.3333333333333333,0.6666666666666667,False,False
+3,direct,left,21,0.05,left pallidum,left thalamus,35,59,6,100,0.35,0.59,0.06,0.94,0.3723404255319149,0.6276595744680851,True,True
+3,direct,left,21,0.1,left striatum,left pallidum,48,28,24,100,0.48,0.28,0.24,0.76,0.631578947368421,0.631578947368421,True,True
+3,direct,left,21,0.1,left striatum,left thalamus,15,30,55,100,0.15,0.3,0.55,0.45,0.3333333333333333,0.6666666666666667,False,False
+3,direct,left,21,0.1,left pallidum,left thalamus,35,59,6,100,0.35,0.59,0.06,0.94,0.3723404255319149,0.6276595744680851,True,True
+3,direct,left,21,0.15,left striatum,left pallidum,48,28,24,100,0.48,0.28,0.24,0.76,0.631578947368421,0.631578947368421,True,True
+3,direct,left,21,0.15,left striatum,left thalamus,15,30,55,100,0.15,0.3,0.55,0.45,0.3333333333333333,0.6666666666666667,False,False
+3,direct,left,21,0.15,left pallidum,left thalamus,35,59,6,100,0.35,0.59,0.06,0.94,0.3723404255319149,0.6276595744680851,True,True
+3,direct,left,21,0.2,left striatum,left pallidum,48,28,24,100,0.48,0.28,0.24,0.76,0.631578947368421,0.631578947368421,True,True
+3,direct,left,21,0.2,left striatum,left thalamus,15,30,55,100,0.15,0.3,0.55,0.45,0.3333333333333333,0.6666666666666667,False,False
+3,direct,left,21,0.2,left pallidum,left thalamus,35,59,6,100,0.35,0.59,0.06,0.94,0.3723404255319149,0.6276595744680851,True,True
+3,direct,right,21,0.0,right striatum,right pallidum,58,29,13,100,0.58,0.29,0.13,0.87,0.6666666666666666,0.6666666666666666,True,True
+3,direct,right,21,0.0,right striatum,right thalamus,21,37,42,100,0.21,0.37,0.42,0.58,0.3620689655172414,0.6379310344827587,True,False
+3,direct,right,21,0.0,right pallidum,right thalamus,33,59,8,100,0.33,0.59,0.08,0.92,0.358695652173913,0.6413043478260869,True,True
+3,direct,right,21,0.05,right striatum,right pallidum,58,29,13,100,0.58,0.29,0.13,0.87,0.6666666666666666,0.6666666666666666,True,True
+3,direct,right,21,0.05,right striatum,right thalamus,21,37,42,100,0.21,0.37,0.42,0.58,0.3620689655172414,0.6379310344827587,True,False
+3,direct,right,21,0.05,right pallidum,right thalamus,33,59,8,100,0.33,0.59,0.08,0.92,0.358695652173913,0.6413043478260869,True,True
+3,direct,right,21,0.1,right striatum,right pallidum,58,29,13,100,0.58,0.29,0.13,0.87,0.6666666666666666,0.6666666666666666,True,True
+3,direct,right,21,0.1,right striatum,right thalamus,21,37,42,100,0.21,0.37,0.42,0.58,0.3620689655172414,0.6379310344827587,True,False
+3,direct,right,21,0.1,right pallidum,right thalamus,33,59,8,100,0.33,0.59,0.08,0.92,0.358695652173913,0.6413043478260869,True,True
+3,direct,right,21,0.15,right striatum,right pallidum,58,29,13,100,0.58,0.29,0.13,0.87,0.6666666666666666,0.6666666666666666,True,True
+3,direct,right,21,0.15,right striatum,right thalamus,21,37,42,100,0.21,0.37,0.42,0.58,0.3620689655172414,0.6379310344827587,True,False
+3,direct,right,21,0.15,right pallidum,right thalamus,33,59,8,100,0.33,0.59,0.08,0.92,0.358695652173913,0.6413043478260869,True,True
+3,direct,right,21,0.2,right striatum,right pallidum,58,29,13,100,0.58,0.29,0.13,0.87,0.6666666666666666,0.6666666666666666,True,True
+3,direct,right,21,0.2,right striatum,right thalamus,21,37,42,100,0.21,0.37,0.42,0.58,0.3620689655172414,0.6379310344827587,True,False
+3,direct,right,21,0.2,right pallidum,right thalamus,33,59,8,100,0.33,0.59,0.08,0.92,0.358695652173913,0.6413043478260869,True,True
+3,indirect,left,21,0.0,left striatum,left pallidum,35,16,49,100,0.35,0.16,0.49,0.51,0.6862745098039215,0.6862745098039215,True,True
+3,indirect,left,21,0.0,left striatum,left thalamus,21,20,59,100,0.21,0.2,0.59,0.41,0.5121951219512195,0.5121951219512195,False,False
+3,indirect,left,21,0.0,left striatum,left ventral DC,53,47,0,100,0.53,0.47,0.0,1.0,0.53,0.53,True,False
+3,indirect,left,21,0.0,left pallidum,left thalamus,39,49,12,100,0.39,0.49,0.12,0.88,0.4431818181818182,0.5568181818181819,True,True
+3,indirect,left,21,0.0,left pallidum,left ventral DC,24,31,45,100,0.24,0.31,0.45,0.55,0.4363636363636363,0.5636363636363637,True,True
+3,indirect,left,21,0.0,left thalamus,left ventral DC,42,38,20,100,0.42,0.38,0.2,0.8,0.5249999999999999,0.5249999999999999,True,False
+3,indirect,left,21,0.05,left striatum,left pallidum,35,16,49,100,0.35,0.16,0.49,0.51,0.6862745098039215,0.6862745098039215,True,True
+3,indirect,left,21,0.05,left striatum,left thalamus,21,20,59,100,0.21,0.2,0.59,0.41,0.5121951219512195,0.5121951219512195,False,False
+3,indirect,left,21,0.05,left striatum,left ventral DC,53,47,0,100,0.53,0.47,0.0,1.0,0.53,0.53,True,False
+3,indirect,left,21,0.05,left pallidum,left thalamus,39,49,12,100,0.39,0.49,0.12,0.88,0.4431818181818182,0.5568181818181819,True,True
+3,indirect,left,21,0.05,left pallidum,left ventral DC,24,31,45,100,0.24,0.31,0.45,0.55,0.4363636363636363,0.5636363636363637,True,True
+3,indirect,left,21,0.05,left thalamus,left ventral DC,42,38,20,100,0.42,0.38,0.2,0.8,0.5249999999999999,0.5249999999999999,True,False
+3,indirect,left,21,0.1,left striatum,left pallidum,35,16,49,100,0.35,0.16,0.49,0.51,0.6862745098039215,0.6862745098039215,True,True
+3,indirect,left,21,0.1,left striatum,left thalamus,21,20,59,100,0.21,0.2,0.59,0.41,0.5121951219512195,0.5121951219512195,False,False
+3,indirect,left,21,0.1,left striatum,left ventral DC,53,47,0,100,0.53,0.47,0.0,1.0,0.53,0.53,True,False
+3,indirect,left,21,0.1,left pallidum,left thalamus,39,49,12,100,0.39,0.49,0.12,0.88,0.4431818181818182,0.5568181818181819,True,True
+3,indirect,left,21,0.1,left pallidum,left ventral DC,24,31,45,100,0.24,0.31,0.45,0.55,0.4363636363636363,0.5636363636363637,True,True
+3,indirect,left,21,0.1,left thalamus,left ventral DC,42,38,20,100,0.42,0.38,0.2,0.8,0.5249999999999999,0.5249999999999999,True,False
+3,indirect,left,21,0.15,left striatum,left pallidum,35,16,49,100,0.35,0.16,0.49,0.51,0.6862745098039215,0.6862745098039215,True,True
+3,indirect,left,21,0.15,left striatum,left thalamus,21,20,59,100,0.21,0.2,0.59,0.41,0.5121951219512195,0.5121951219512195,False,False
+3,indirect,left,21,0.15,left striatum,left ventral DC,53,47,0,100,0.53,0.47,0.0,1.0,0.53,0.53,True,False
+3,indirect,left,21,0.15,left pallidum,left thalamus,39,49,12,100,0.39,0.49,0.12,0.88,0.4431818181818182,0.5568181818181819,True,True
+3,indirect,left,21,0.15,left pallidum,left ventral DC,24,31,45,100,0.24,0.31,0.45,0.55,0.4363636363636363,0.5636363636363637,True,True
+3,indirect,left,21,0.15,left thalamus,left ventral DC,42,38,20,100,0.42,0.38,0.2,0.8,0.5249999999999999,0.5249999999999999,True,False
+3,indirect,left,21,0.2,left striatum,left pallidum,35,15,50,100,0.35,0.15,0.5,0.5,0.7,0.7,True,True
+3,indirect,left,21,0.2,left striatum,left thalamus,21,20,59,100,0.21,0.2,0.59,0.41,0.5121951219512195,0.5121951219512195,False,False
+3,indirect,left,21,0.2,left striatum,left ventral DC,53,47,0,100,0.53,0.47,0.0,1.0,0.53,0.53,True,False
+3,indirect,left,21,0.2,left pallidum,left thalamus,39,49,12,100,0.39,0.49,0.12,0.88,0.4431818181818182,0.5568181818181819,True,True
+3,indirect,left,21,0.2,left pallidum,left ventral DC,24,31,45,100,0.24,0.31,0.45,0.55,0.4363636363636363,0.5636363636363637,True,True
+3,indirect,left,21,0.2,left thalamus,left ventral DC,42,38,20,100,0.42,0.38,0.2,0.8,0.5249999999999999,0.5249999999999999,True,False
+3,indirect,right,21,0.0,right striatum,right pallidum,55,20,25,100,0.55,0.2,0.25,0.75,0.7333333333333334,0.7333333333333334,True,True
+3,indirect,right,21,0.0,right striatum,right thalamus,21,20,59,100,0.21,0.2,0.59,0.41,0.5121951219512195,0.5121951219512195,False,False
+3,indirect,right,21,0.0,right striatum,right ventral DC,42,54,4,100,0.42,0.54,0.04,0.96,0.4375,0.5625,True,False
+3,indirect,right,21,0.0,right pallidum,right thalamus,33,57,10,100,0.33,0.57,0.1,0.9,0.3666666666666667,0.6333333333333333,True,True
+3,indirect,right,21,0.0,right pallidum,right ventral DC,8,24,68,100,0.08,0.24,0.68,0.32,0.25,0.75,False,True
+3,indirect,right,21,0.0,right thalamus,right ventral DC,33,58,9,100,0.33,0.58,0.09,0.91,0.3626373626373626,0.6373626373626373,True,False
+3,indirect,right,21,0.05,right striatum,right pallidum,55,20,25,100,0.55,0.2,0.25,0.75,0.7333333333333334,0.7333333333333334,True,True
+3,indirect,right,21,0.05,right striatum,right thalamus,21,20,59,100,0.21,0.2,0.59,0.41,0.5121951219512195,0.5121951219512195,False,False
+3,indirect,right,21,0.05,right striatum,right ventral DC,42,54,4,100,0.42,0.54,0.04,0.96,0.4375,0.5625,True,False
+3,indirect,right,21,0.05,right pallidum,right thalamus,33,57,10,100,0.33,0.57,0.1,0.9,0.3666666666666667,0.6333333333333333,True,True
+3,indirect,right,21,0.05,right pallidum,right ventral DC,8,24,68,100,0.08,0.24,0.68,0.32,0.25,0.75,False,True
+3,indirect,right,21,0.05,right thalamus,right ventral DC,33,58,9,100,0.33,0.58,0.09,0.91,0.3626373626373626,0.6373626373626373,True,False
+3,indirect,right,21,0.1,right striatum,right pallidum,55,20,25,100,0.55,0.2,0.25,0.75,0.7333333333333334,0.7333333333333334,True,True
+3,indirect,right,21,0.1,right striatum,right thalamus,21,20,59,100,0.21,0.2,0.59,0.41,0.5121951219512195,0.5121951219512195,False,False
+3,indirect,right,21,0.1,right striatum,right ventral DC,42,54,4,100,0.42,0.54,0.04,0.96,0.4375,0.5625,True,False
+3,indirect,right,21,0.1,right pallidum,right thalamus,33,57,10,100,0.33,0.57,0.1,0.9,0.3666666666666667,0.6333333333333333,True,True
+3,indirect,right,21,0.1,right pallidum,right ventral DC,8,24,68,100,0.08,0.24,0.68,0.32,0.25,0.75,False,True
+3,indirect,right,21,0.1,right thalamus,right ventral DC,33,58,9,100,0.33,0.58,0.09,0.91,0.3626373626373626,0.6373626373626373,True,False
+3,indirect,right,21,0.15,right striatum,right pallidum,55,20,25,100,0.55,0.2,0.25,0.75,0.7333333333333334,0.7333333333333334,True,True
+3,indirect,right,21,0.15,right striatum,right thalamus,21,20,59,100,0.21,0.2,0.59,0.41,0.5121951219512195,0.5121951219512195,False,False
+3,indirect,right,21,0.15,right striatum,right ventral DC,42,54,4,100,0.42,0.54,0.04,0.96,0.4375,0.5625,True,False
+3,indirect,right,21,0.15,right pallidum,right thalamus,33,57,10,100,0.33,0.57,0.1,0.9,0.3666666666666667,0.6333333333333333,True,True
+3,indirect,right,21,0.15,right pallidum,right ventral DC,8,24,68,100,0.08,0.24,0.68,0.32,0.25,0.75,False,True
+3,indirect,right,21,0.15,right thalamus,right ventral DC,33,58,9,100,0.33,0.58,0.09,0.91,0.3626373626373626,0.6373626373626373,True,False
+3,indirect,right,21,0.2,right striatum,right pallidum,55,20,25,100,0.55,0.2,0.25,0.75,0.7333333333333334,0.7333333333333334,True,True
+3,indirect,right,21,0.2,right striatum,right thalamus,21,20,59,100,0.21,0.2,0.59,0.41,0.5121951219512195,0.5121951219512195,False,False
+3,indirect,right,21,0.2,right striatum,right ventral DC,42,54,4,100,0.42,0.54,0.04,0.96,0.4375,0.5625,True,False
+3,indirect,right,21,0.2,right pallidum,right thalamus,33,57,10,100,0.33,0.57,0.1,0.9,0.3666666666666667,0.6333333333333333,True,True
+3,indirect,right,21,0.2,right pallidum,right ventral DC,8,24,68,100,0.08,0.24,0.68,0.32,0.25,0.75,False,True
+3,indirect,right,21,0.2,right thalamus,right ventral DC,33,58,9,100,0.33,0.58,0.09,0.91,0.3626373626373626,0.6373626373626373,True,False
+4,direct,left,11,0.0,left striatum,left pallidum,53,32,15,100,0.53,0.32,0.15,0.85,0.6235294117647059,0.6235294117647059,True,True
+4,direct,left,11,0.0,left striatum,left thalamus,17,36,47,100,0.17,0.36,0.47,0.53,0.32075471698113206,0.679245283018868,True,False
+4,direct,left,11,0.0,left pallidum,left thalamus,19,61,20,100,0.19,0.61,0.2,0.8,0.2375,0.7625,True,True
+4,direct,left,11,0.05,left striatum,left pallidum,53,32,15,100,0.53,0.32,0.15,0.85,0.6235294117647059,0.6235294117647059,True,True
+4,direct,left,11,0.05,left striatum,left thalamus,17,36,47,100,0.17,0.36,0.47,0.53,0.32075471698113206,0.679245283018868,True,False
+4,direct,left,11,0.05,left pallidum,left thalamus,19,61,20,100,0.19,0.61,0.2,0.8,0.2375,0.7625,True,True
+4,direct,left,11,0.1,left striatum,left pallidum,53,32,15,100,0.53,0.32,0.15,0.85,0.6235294117647059,0.6235294117647059,True,True
+4,direct,left,11,0.1,left striatum,left thalamus,17,36,47,100,0.17,0.36,0.47,0.53,0.32075471698113206,0.679245283018868,True,False
+4,direct,left,11,0.1,left pallidum,left thalamus,19,61,20,100,0.19,0.61,0.2,0.8,0.2375,0.7625,True,True
+4,direct,left,11,0.15,left striatum,left pallidum,53,32,15,100,0.53,0.32,0.15,0.85,0.6235294117647059,0.6235294117647059,True,True
+4,direct,left,11,0.15,left striatum,left thalamus,17,36,47,100,0.17,0.36,0.47,0.53,0.32075471698113206,0.679245283018868,True,False
+4,direct,left,11,0.15,left pallidum,left thalamus,19,61,20,100,0.19,0.61,0.2,0.8,0.2375,0.7625,True,True
+4,direct,left,11,0.2,left striatum,left pallidum,53,32,15,100,0.53,0.32,0.15,0.85,0.6235294117647059,0.6235294117647059,True,True
+4,direct,left,11,0.2,left striatum,left thalamus,17,33,50,100,0.17,0.33,0.5,0.5,0.34,0.6599999999999999,True,False
+4,direct,left,11,0.2,left pallidum,left thalamus,19,59,22,100,0.19,0.59,0.22,0.78,0.24358974358974358,0.7564102564102564,True,True
+4,direct,right,11,0.0,right striatum,right pallidum,64,34,2,100,0.64,0.34,0.02,0.98,0.653061224489796,0.653061224489796,True,True
+4,direct,right,11,0.0,right striatum,right thalamus,44,25,31,100,0.44,0.25,0.31,0.69,0.6376811594202899,0.6376811594202899,True,False
+4,direct,right,11,0.0,right pallidum,right thalamus,18,14,68,100,0.18,0.14,0.68,0.32,0.5625,0.5625,False,True
+4,direct,right,11,0.05,right striatum,right pallidum,64,34,2,100,0.64,0.34,0.02,0.98,0.653061224489796,0.653061224489796,True,True
+4,direct,right,11,0.05,right striatum,right thalamus,44,25,31,100,0.44,0.25,0.31,0.69,0.6376811594202899,0.6376811594202899,True,False
+4,direct,right,11,0.05,right pallidum,right thalamus,18,14,68,100,0.18,0.14,0.68,0.32,0.5625,0.5625,False,True
+4,direct,right,11,0.1,right striatum,right pallidum,64,34,2,100,0.64,0.34,0.02,0.98,0.653061224489796,0.653061224489796,True,True
+4,direct,right,11,0.1,right striatum,right thalamus,44,25,31,100,0.44,0.25,0.31,0.69,0.6376811594202899,0.6376811594202899,True,False
+4,direct,right,11,0.1,right pallidum,right thalamus,18,14,68,100,0.18,0.14,0.68,0.32,0.5625,0.5625,False,True
+4,direct,right,11,0.15,right striatum,right pallidum,64,34,2,100,0.64,0.34,0.02,0.98,0.653061224489796,0.653061224489796,True,True
+4,direct,right,11,0.15,right striatum,right thalamus,44,25,31,100,0.44,0.25,0.31,0.69,0.6376811594202899,0.6376811594202899,True,False
+4,direct,right,11,0.15,right pallidum,right thalamus,18,14,68,100,0.18,0.14,0.68,0.32,0.5625,0.5625,False,True
+4,direct,right,11,0.2,right striatum,right pallidum,64,34,2,100,0.64,0.34,0.02,0.98,0.653061224489796,0.653061224489796,True,True
+4,direct,right,11,0.2,right striatum,right thalamus,44,25,31,100,0.44,0.25,0.31,0.69,0.6376811594202899,0.6376811594202899,True,False
+4,direct,right,11,0.2,right pallidum,right thalamus,18,14,68,100,0.18,0.14,0.68,0.32,0.5625,0.5625,False,True
+4,indirect,left,11,0.0,left striatum,left pallidum,56,25,19,100,0.56,0.25,0.19,0.81,0.6913580246913581,0.6913580246913581,True,True
+4,indirect,left,11,0.0,left striatum,left thalamus,25,21,54,100,0.25,0.21,0.54,0.46,0.5434782608695652,0.5434782608695652,False,False
+4,indirect,left,11,0.0,left striatum,left ventral DC,30,38,32,100,0.3,0.38,0.32,0.68,0.4411764705882352,0.5588235294117647,True,False
+4,indirect,left,11,0.0,left pallidum,left thalamus,17,30,53,100,0.17,0.3,0.53,0.47,0.3617021276595745,0.6382978723404256,False,True
+4,indirect,left,11,0.0,left pallidum,left ventral DC,36,54,10,100,0.36,0.54,0.1,0.9,0.39999999999999997,0.6000000000000001,True,True
+4,indirect,left,11,0.0,left thalamus,left ventral DC,29,59,12,100,0.29,0.59,0.12,0.88,0.32954545454545453,0.6704545454545454,True,False
+4,indirect,left,11,0.05,left striatum,left pallidum,56,25,19,100,0.56,0.25,0.19,0.81,0.6913580246913581,0.6913580246913581,True,True
+4,indirect,left,11,0.05,left striatum,left thalamus,25,21,54,100,0.25,0.21,0.54,0.46,0.5434782608695652,0.5434782608695652,False,False
+4,indirect,left,11,0.05,left striatum,left ventral DC,30,38,32,100,0.3,0.38,0.32,0.68,0.4411764705882352,0.5588235294117647,True,False
+4,indirect,left,11,0.05,left pallidum,left thalamus,17,30,53,100,0.17,0.3,0.53,0.47,0.3617021276595745,0.6382978723404256,False,True
+4,indirect,left,11,0.05,left pallidum,left ventral DC,36,54,10,100,0.36,0.54,0.1,0.9,0.39999999999999997,0.6000000000000001,True,True
+4,indirect,left,11,0.05,left thalamus,left ventral DC,29,59,12,100,0.29,0.59,0.12,0.88,0.32954545454545453,0.6704545454545454,True,False
+4,indirect,left,11,0.1,left striatum,left pallidum,56,25,19,100,0.56,0.25,0.19,0.81,0.6913580246913581,0.6913580246913581,True,True
+4,indirect,left,11,0.1,left striatum,left thalamus,25,21,54,100,0.25,0.21,0.54,0.46,0.5434782608695652,0.5434782608695652,False,False
+4,indirect,left,11,0.1,left striatum,left ventral DC,30,38,32,100,0.3,0.38,0.32,0.68,0.4411764705882352,0.5588235294117647,True,False
+4,indirect,left,11,0.1,left pallidum,left thalamus,17,30,53,100,0.17,0.3,0.53,0.47,0.3617021276595745,0.6382978723404256,False,True
+4,indirect,left,11,0.1,left pallidum,left ventral DC,36,54,10,100,0.36,0.54,0.1,0.9,0.39999999999999997,0.6000000000000001,True,True
+4,indirect,left,11,0.1,left thalamus,left ventral DC,28,59,13,100,0.28,0.59,0.13,0.87,0.32183908045977017,0.6781609195402298,True,False
+4,indirect,left,11,0.15,left striatum,left pallidum,56,25,19,100,0.56,0.25,0.19,0.81,0.6913580246913581,0.6913580246913581,True,True
+4,indirect,left,11,0.15,left striatum,left thalamus,25,21,54,100,0.25,0.21,0.54,0.46,0.5434782608695652,0.5434782608695652,False,False
+4,indirect,left,11,0.15,left striatum,left ventral DC,30,38,32,100,0.3,0.38,0.32,0.68,0.4411764705882352,0.5588235294117647,True,False
+4,indirect,left,11,0.15,left pallidum,left thalamus,17,30,53,100,0.17,0.3,0.53,0.47,0.3617021276595745,0.6382978723404256,False,True
+4,indirect,left,11,0.15,left pallidum,left ventral DC,36,54,10,100,0.36,0.54,0.1,0.9,0.39999999999999997,0.6000000000000001,True,True
+4,indirect,left,11,0.15,left thalamus,left ventral DC,28,59,13,100,0.28,0.59,0.13,0.87,0.32183908045977017,0.6781609195402298,True,False
+4,indirect,left,11,0.2,left striatum,left pallidum,56,25,19,100,0.56,0.25,0.19,0.81,0.6913580246913581,0.6913580246913581,True,True
+4,indirect,left,11,0.2,left striatum,left thalamus,25,20,55,100,0.25,0.2,0.55,0.45,0.5555555555555556,0.5555555555555556,False,False
+4,indirect,left,11,0.2,left striatum,left ventral DC,30,38,32,100,0.3,0.38,0.32,0.68,0.4411764705882352,0.5588235294117647,True,False
+4,indirect,left,11,0.2,left pallidum,left thalamus,17,27,56,100,0.17,0.27,0.56,0.44,0.3863636363636364,0.6136363636363635,False,True
+4,indirect,left,11,0.2,left pallidum,left ventral DC,36,54,10,100,0.36,0.54,0.1,0.9,0.39999999999999997,0.6000000000000001,True,True
+4,indirect,left,11,0.2,left thalamus,left ventral DC,28,59,13,100,0.28,0.59,0.13,0.87,0.32183908045977017,0.6781609195402298,True,False
+4,indirect,right,11,0.0,right striatum,right pallidum,59,40,1,100,0.59,0.4,0.01,0.99,0.5959595959595959,0.5959595959595959,True,True
+4,indirect,right,11,0.0,right striatum,right thalamus,28,25,47,100,0.28,0.25,0.47,0.53,0.5283018867924528,0.5283018867924528,True,False
+4,indirect,right,11,0.0,right striatum,right ventral DC,21,23,56,100,0.21,0.23,0.56,0.44,0.47727272727272724,0.5227272727272727,False,False
+4,indirect,right,11,0.0,right pallidum,right thalamus,15,12,73,100,0.15,0.12,0.73,0.27,0.5555555555555555,0.5555555555555555,False,True
+4,indirect,right,11,0.0,right pallidum,right ventral DC,23,43,34,100,0.23,0.43,0.34,0.66,0.3484848484848485,0.6515151515151515,True,True
+4,indirect,right,11,0.0,right thalamus,right ventral DC,19,72,9,100,0.19,0.72,0.09,0.91,0.2087912087912088,0.7912087912087912,True,False
+4,indirect,right,11,0.05,right striatum,right pallidum,59,40,1,100,0.59,0.4,0.01,0.99,0.5959595959595959,0.5959595959595959,True,True
+4,indirect,right,11,0.05,right striatum,right thalamus,28,25,47,100,0.28,0.25,0.47,0.53,0.5283018867924528,0.5283018867924528,True,False
+4,indirect,right,11,0.05,right striatum,right ventral DC,21,23,56,100,0.21,0.23,0.56,0.44,0.47727272727272724,0.5227272727272727,False,False
+4,indirect,right,11,0.05,right pallidum,right thalamus,15,12,73,100,0.15,0.12,0.73,0.27,0.5555555555555555,0.5555555555555555,False,True
+4,indirect,right,11,0.05,right pallidum,right ventral DC,23,43,34,100,0.23,0.43,0.34,0.66,0.3484848484848485,0.6515151515151515,True,True
+4,indirect,right,11,0.05,right thalamus,right ventral DC,19,72,9,100,0.19,0.72,0.09,0.91,0.2087912087912088,0.7912087912087912,True,False
+4,indirect,right,11,0.1,right striatum,right pallidum,59,40,1,100,0.59,0.4,0.01,0.99,0.5959595959595959,0.5959595959595959,True,True
+4,indirect,right,11,0.1,right striatum,right thalamus,28,25,47,100,0.28,0.25,0.47,0.53,0.5283018867924528,0.5283018867924528,True,False
+4,indirect,right,11,0.1,right striatum,right ventral DC,21,23,56,100,0.21,0.23,0.56,0.44,0.47727272727272724,0.5227272727272727,False,False
+4,indirect,right,11,0.1,right pallidum,right thalamus,15,12,73,100,0.15,0.12,0.73,0.27,0.5555555555555555,0.5555555555555555,False,True
+4,indirect,right,11,0.1,right pallidum,right ventral DC,23,43,34,100,0.23,0.43,0.34,0.66,0.3484848484848485,0.6515151515151515,True,True
+4,indirect,right,11,0.1,right thalamus,right ventral DC,19,72,9,100,0.19,0.72,0.09,0.91,0.2087912087912088,0.7912087912087912,True,False
+4,indirect,right,11,0.15,right striatum,right pallidum,59,40,1,100,0.59,0.4,0.01,0.99,0.5959595959595959,0.5959595959595959,True,True
+4,indirect,right,11,0.15,right striatum,right thalamus,28,25,47,100,0.28,0.25,0.47,0.53,0.5283018867924528,0.5283018867924528,True,False
+4,indirect,right,11,0.15,right striatum,right ventral DC,21,23,56,100,0.21,0.23,0.56,0.44,0.47727272727272724,0.5227272727272727,False,False
+4,indirect,right,11,0.15,right pallidum,right thalamus,15,12,73,100,0.15,0.12,0.73,0.27,0.5555555555555555,0.5555555555555555,False,True
+4,indirect,right,11,0.15,right pallidum,right ventral DC,23,42,35,100,0.23,0.42,0.35,0.65,0.35384615384615387,0.6461538461538461,True,True
+4,indirect,right,11,0.15,right thalamus,right ventral DC,19,72,9,100,0.19,0.72,0.09,0.91,0.2087912087912088,0.7912087912087912,True,False
+4,indirect,right,11,0.2,right striatum,right pallidum,59,40,1,100,0.59,0.4,0.01,0.99,0.5959595959595959,0.5959595959595959,True,True
+4,indirect,right,11,0.2,right striatum,right thalamus,28,25,47,100,0.28,0.25,0.47,0.53,0.5283018867924528,0.5283018867924528,True,False
+4,indirect,right,11,0.2,right striatum,right ventral DC,21,23,56,100,0.21,0.23,0.56,0.44,0.47727272727272724,0.5227272727272727,False,False
+4,indirect,right,11,0.2,right pallidum,right thalamus,15,12,73,100,0.15,0.12,0.73,0.27,0.5555555555555555,0.5555555555555555,False,True
+4,indirect,right,11,0.2,right pallidum,right ventral DC,22,41,37,100,0.22,0.41,0.37,0.63,0.3492063492063492,0.6507936507936508,True,True
+4,indirect,right,11,0.2,right thalamus,right ventral DC,19,72,9,100,0.19,0.72,0.09,0.91,0.2087912087912088,0.7912087912087912,True,False
